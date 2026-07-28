@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title >Puzzle Game</title>
+    
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 class="cl">Puzzle Solving Game</h1>
+<h3 id="moveCount" class="cl">Moves:0</h3>
+    <h4 id="cm" class="cl">Correct Moves:0</h4>
+    <h4 id="wm" class="cl">Wrong Moves</h4>
+    <!-- Maze Grid -->
+    <div id="grid"></div>
+    <div id="quizModal" class="hidden">
+
+    <div class="modal-content">
+
+        <h2 id="questionText"></h2>
+
+        <div id="options"></div>
+
+        <button id="submitBtn">Submit</button>
+
+    </div>
+
+</div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
