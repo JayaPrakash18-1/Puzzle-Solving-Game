@@ -5,6 +5,11 @@ const questions = [
         options: ["Stack", "Queue", "Tree", "Heap"],
         answer: "Queue"
     },
+	{
+        question: "Which data structure follows FIFO?",
+        options: ["LinkedList","Queue", "Tree", "Heap"],
+        answer: "Queue"
+    },
 
     {
         question: "Which keyword is used to inherit a class in Java?",
