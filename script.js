@@ -385,10 +385,35 @@ generateMaze();
 renderMaze();
 document.addEventListener("keydown", function(event) {
 
-    movePlayer(event.key);
+    const allowedKeys = [
+        "ArrowUp",
+        "ArrowDown",
+        "ArrowLeft",
+        "ArrowRight"
+    ];
+
+    if (allowedKeys.includes(event.key)) {
+        event.preventDefault();
+        movePlayer(event.key);
+    }
 
 });
 
 document
   .getElementById("submitBtn")
     .addEventListener("click", checkAnswer);
+    document.getElementById("upBtn").addEventListener("click", function() {
+    movePlayer("ArrowUp");
+});
+
+document.getElementById("downBtn").addEventListener("click", function() {
+    movePlayer("ArrowDown");
+});
+
+document.getElementById("leftBtn").addEventListener("click", function() {
+    movePlayer("ArrowLeft");
+});
+
+document.getElementById("rightBtn").addEventListener("click", function() {
+    movePlayer("ArrowRight");
+});

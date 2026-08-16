@@ -77,3 +77,24 @@ h1 {
     padding:10px 20px;
 
 }
+#controls {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#controls button {
+    width: 55px;
+    height: 55px;
+    margin: 4px;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+#controls button:active {
+    transform: scale(0.95);
+}
